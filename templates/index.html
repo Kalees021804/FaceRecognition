@@ -1,0 +1,17 @@
+<!doctype html>
+<html>
+<head>
+  <title>Face Recognition</title>
+  <style>
+    body { text-align: center; font-family: Arial; background: #fafafa; }
+    h1 { margin: 20px; }
+    .video { border: 2px solid #ccc; border-radius: 8px; background: white; padding: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Real-Time Face Recognition</h1>
+  <div class="video">
+    <img src="{{ url_for('video_feed') }}" width="640" height="480">
+  </div>
+</body>
+</html>
